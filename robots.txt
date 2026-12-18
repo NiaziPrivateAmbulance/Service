@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mianwaliambu5398.github.io/NiaziAmbulance/sitemap.xml
