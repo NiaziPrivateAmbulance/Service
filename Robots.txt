@@ -1,5 +1,4 @@
-
 User-agent: *
 Allow: /
 
-Sitemap: https://niaziprivateambulance.github.io/Service/sitemap.xml
+Sitemap: https://niaziambulance.com/Sitemap.xml
