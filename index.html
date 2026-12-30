@@ -21,6 +21,18 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="canonical" href="https://niaziambulance.com/">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="icon" href="assets/logo-niazi.png">
+<link rel="preload" as="image" href="assets/poster-mianwali.png" fetchpriority="high">
+<style>
+/* Keep posters and vehicle photos fully visible without cropping. */
+.hero-poster, .photo, .vehicle img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+.hero-poster { max-width: 100%; }
+</style>
 
 <meta property="og:title" content="Home | Niazi Private Ambulance Service">
 <meta property="og:description" content="Niazi Private Ambulance Service in Mianwali. Call or WhatsApp for local patient transport, intercity transfers and vehicle availability.">
@@ -38,7 +50,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <header class="head">
 <div class="wrap nav">
 <a class="brand" href="index.html">
-<img src="assets/logo-niazi.png" alt="Niazi logo">
+<img src="assets/logo-niazi.png" width="1536" height="1536" alt="Niazi logo" decoding="async">
 <span>
 <b>NIAZI PRIVATE<br>AMBULANCE SERVICE</b>
 <small>24/7 • MIANWALI & PAKISTAN</small>
@@ -73,7 +85,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <p>✓ Local & intercity requests &nbsp; ✓ Vehicle options on request &nbsp; ✓ Booking contact day and night</p>
 </div>
 <div>
-<img src="assets/poster-mianwali.png" alt="Niazi ambulance Mianwali service poster">
+<img class="hero-poster" src="assets/poster-mianwali.png" width="1404" height="1536" alt="Niazi ambulance Mianwali service poster" fetchpriority="high" decoding="async">
 </div>
 </div>
 </section>
@@ -124,7 +136,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </ul>
 <a class="btn red" href="services.html">Explore All Services</a>
 </div>
-<img class="photo" src="assets/transfer-poster.png" alt="Patient transfer ambulance poster">
+<img class="photo" src="assets/transfer-poster.png" width="1536" height="1024" alt="Patient transfer ambulance poster" loading="lazy" decoding="async">
 </div>
 </section>
 
@@ -137,7 +149,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="fleet">
 <article class="vehicle">
-<img src="assets/vehicle-suzuki-every.png" alt="Compact Suzuki Every ambulance">
+<img src="assets/vehicle-suzuki-every.png" width="1152" height="1536" alt="Compact Suzuki Every ambulance" loading="lazy" decoding="async">
 <div>
 <h3>Compact Suzuki Every</h3>
 <p>Compact option for selected local transfers where suitable.</p>
@@ -145,7 +157,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </article>
 <article class="vehicle">
-<img src="assets/vehicle-hiace.png" alt="Large Hiace ambulance">
+<img src="assets/vehicle-hiace.png" width="1152" height="1536" alt="Large Hiace ambulance" loading="lazy" decoding="async">
 <div>
 <h3>Large Hiace Ambulance</h3>
 <p>Spacious option for longer journeys and patient-transfer requirements.</p>
@@ -153,7 +165,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 </article>
 <article class="vehicle">
-<img src="assets/icu-poster.png" alt="ICU ventilator ambulance poster">
+<img src="assets/icu-poster.png" width="1536" height="1024" alt="ICU ventilator ambulance poster" loading="lazy" decoding="async">
 <div>
 <h3>ICU / Ventilator Option</h3>
 <p>Request an equipped vehicle and confirm equipment and crew availability.</p>
@@ -193,7 +205,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <section class="section">
 <div class="wrap grid2">
-<img class="photo" src="assets/ambulance-interior.jpg" alt="Ambulance patient compartment interior">
+<img class="photo" src="assets/ambulance-interior.jpg" width="1321" height="1536" alt="Ambulance patient compartment interior" loading="lazy" decoding="async">
 <div>
 <span class="tag">Inside the vehicle</span>
 <h2>Interior & Equipment Information</h2>
@@ -260,7 +272,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <div class="footgrid">
 <div>
 <a class="brand" href="index.html">
-<img src="assets/logo-niazi.png" alt="">
+<img src="assets/logo-niazi.png" width="1536" height="1536" alt="" loading="lazy" decoding="async">
 <span>
 <b style="color:white">NIAZI PRIVATE<br>AMBULANCE SERVICE</b>
 <small style="color:#9dd8b5">MIANWALI • PAKISTAN</small>
