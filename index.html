@@ -28,30 +28,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <link rel="preload" as="image" href="assets/niazi-all-pakistan-ambulance-hero-v2.webp" fetchpriority="high">
 
+
 <style>
+/* Complete homepage poster - no cropping */
 .hero-poster {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  border-radius: 16px;
+  margin: 0 auto;
+}
+
+/* Keep image column inside the hero layout */
+.hero .grid2 > div:last-child {
+  min-width: 0;
+  width: 100%;
+  overflow: visible;
+}
+
+/* Other website photos */
+.photo,
+.vehicle img {
   display: block;
   width: 100%;
-  max-width: 100%;
   height: auto;
-  aspect-ratio: 3 / 2;
   object-fit: contain;
   object-position: center;
 }
 
-.photo, .vehicle img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-}
+/* Tablet and mobile */
+@media (max-width: 900px) {
+  .hero .grid2 {
+    grid-template-columns: 1fr;
+  }
 
-@media (max-width: 760px) {
   .hero-poster {
-    width: 100%;
-    height: auto;
-    margin-inline: auto;
+    width: 100% !important;
+    height: auto !important;
+    margin: 20px auto 0;
   }
 }
 </style>
