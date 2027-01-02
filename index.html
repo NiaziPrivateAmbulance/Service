@@ -29,51 +29,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preload" as="image" href="assets/niazi-all-pakistan-ambulance-hero-v2.webp" fetchpriority="high">
 
 
-<style>
-/* Complete homepage poster - no cropping */
-.hero-poster {
-  display: block !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
-  max-height: none !important;
-  aspect-ratio: auto !important;
-  object-fit: contain !important;
-  object-position: center !important;
-  border-radius: 16px;
-  margin: 0 auto;
-}
-
-/* Keep image column inside the hero layout */
-.hero .grid2 > div:last-child {
-  min-width: 0;
-  width: 100%;
-  overflow: visible;
-}
-
-/* Other website photos */
-.photo,
-.vehicle img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-}
-
-/* Tablet and mobile */
-@media (max-width: 900px) {
-  .hero .grid2 {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-poster {
-    width: 100% !important;
-    height: auto !important;
-    margin: 20px auto 0;
-  }
-}
-</style>
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://niaziambulance.com/">
@@ -205,6 +160,7 @@ width="1536"
 height="1024"
 alt="Niazi Private Ambulance Service All Pakistan poster featuring large and small ambulances, local and long-distance patient transfers, AC and non-AC ambulance, heater, ICU, ventilator and oxygen support"
 fetchpriority="high"
+loading="eager"
 decoding="async">
 </div>
 
@@ -268,7 +224,7 @@ decoding="async">
 <a class="btn red" href="services.html">Explore All Services</a>
 </div>
 
-<img class="photo" src="assets/transfer-poster.png" width="1536" height="1024" alt="Patient transfer ambulance poster" loading="lazy" decoding="async">
+<img class="photo" src="assets/transfer-poster.png" width="1536" height="1024" alt="Patient transfer ambulance poster" loading="lazy" fetchpriority="low" decoding="async">
 
 </div>
 </section>
@@ -285,7 +241,7 @@ decoding="async">
 <div class="fleet">
 
 <article class="vehicle">
-<img src="assets/vehicle-suzuki-every.png" width="1152" height="1536" alt="Compact Suzuki Every ambulance" loading="lazy" decoding="async">
+<img src="assets/vehicle-suzuki-every.png" width="1152" height="1536" alt="Compact Suzuki Every ambulance" loading="lazy" fetchpriority="low" decoding="async">
 <div>
 <h3>Compact Suzuki Every</h3>
 <p>Compact option for selected local transfers where suitable.</p>
@@ -294,7 +250,7 @@ decoding="async">
 </article>
 
 <article class="vehicle">
-<img src="assets/vehicle-hiace.png" width="1152" height="1536" alt="Large Hiace ambulance" loading="lazy" decoding="async">
+<img src="assets/vehicle-hiace.png" width="1152" height="1536" alt="Large Hiace ambulance" loading="lazy" fetchpriority="low" decoding="async">
 <div>
 <h3>Large Hiace Ambulance</h3>
 <p>Spacious option for longer journeys and patient-transfer requirements.</p>
@@ -303,7 +259,7 @@ decoding="async">
 </article>
 
 <article class="vehicle">
-<img src="assets/icu-poster.png" width="1536" height="1024" alt="ICU ventilator ambulance poster" loading="lazy" decoding="async">
+<img src="assets/icu-poster.png" width="1536" height="1024" alt="ICU ventilator ambulance poster" loading="lazy" fetchpriority="low" decoding="async">
 <div>
 <h3>ICU / Ventilator Option</h3>
 <p>Request an equipped vehicle and confirm equipment and crew availability.</p>
@@ -349,7 +305,7 @@ decoding="async">
 <section class="section">
 <div class="wrap grid2">
 
-<img class="photo" src="assets/ambulance-interior.jpg" width="1321" height="1536" alt="Ambulance patient compartment interior" loading="lazy" decoding="async">
+<img class="photo" src="assets/ambulance-interior.jpg" width="1321" height="1536" alt="Ambulance patient compartment interior" loading="lazy" fetchpriority="low" decoding="async">
 
 <div>
 <span class="tag">Inside the vehicle</span>
@@ -436,7 +392,7 @@ decoding="async">
 
 <div>
 <a class="brand" href="index.html">
-<img src="assets/logo-niazi.png" width="1536" height="1536" alt="" loading="lazy" decoding="async">
+<img src="assets/logo-niazi.png" width="1536" height="1536" alt="" loading="lazy" fetchpriority="low" decoding="async">
 <span>
 <b style="color:white">NIAZI PRIVATE<br>AMBULANCE SERVICE</b>
 <small style="color:#9dd8b5">ALL PAKISTAN SERVICE</small>
@@ -447,7 +403,7 @@ decoding="async">
 </div>
 
 <div>
-<h4>Quick Links</h4>
+<h3>Quick Links</h3>
 <a href="services.html">Services</a>
 <a href="vehicles.html">Vehicles</a>
 <a href="areas.html">Service Areas</a>
@@ -455,7 +411,7 @@ decoding="async">
 </div>
 
 <div>
-<h4>Information</h4>
+<h3>Information</h3>
 <a href="about.html">About Us</a>
 <a href="faq.html">FAQs</a>
 <a href="blog.html">Blog</a>
@@ -464,7 +420,7 @@ decoding="async">
 </div>
 
 <div>
-<h4>Contact</h4>
+<h3>Contact</h3>
 <a href="tel:+923059129038">0305-9129038</a>
 <a href="https://wa.me/923059129038?text=Assalam-o-Alaikum%2C%20I%20need%20ambulance%20service.%20Please%20confirm%20availability%20and%20charges.">WhatsApp Booking</a>
 <a href="https://www.google.com/maps/search/?api=1&query=Hospital+Road%2C+near+Obaid+Noor+Hospital%2C+Mianwali%2C+Pakistan">Hospital Road, Mianwali</a>
@@ -486,7 +442,7 @@ decoding="async">
 <a class="wa" href="https://wa.me/923059129038?text=Assalam-o-Alaikum%2C%20I%20need%20ambulance%20service.%20Please%20confirm%20availability%20and%20charges." target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
 </div>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js" defer></script>
 
 </body>
 </html>
